@@ -1,0 +1,64 @@
+<script>
+  (function () {
+    // Skip post footer widgets on blog listing pages
+    if (document.querySelector(".quarto-listing")) {
+      return;
+    }
+
+    const mainEl = document.getElementById("quarto-document-content");
+    if (!mainEl) return;
+
+    // 1. Minimal Buttondown email notification signup
+    const subscribe = document.createElement("section");
+    subscribe.className = "subscribe-bar post-subscribe";
+    subscribe.setAttribute("aria-label", "Email notifications");
+    subscribe.innerHTML = `
+      <div class="subscribe-copy">
+        <strong>Email notifications</strong>
+        <span>Get an email when a new post goes up.</span>
+      </div>
+      <form
+        action="https://buttondown.com/api/emails/embed-subscribe/danielkunk"
+        method="post"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="subscribe-form"
+      >
+        <label for="bd-email-post" class="visually-hidden">Email address</label>
+        <input
+          type="email"
+          name="email"
+          id="bd-email-post"
+          placeholder="you@example.com"
+          required
+          autocomplete="email"
+        />
+        <input type="hidden" name="embed" value="1" />
+        <button type="submit" class="btn-subscribe">Subscribe</button>
+        <a href="../index.xml" class="subscribe-rss" title="RSS feed" aria-label="RSS feed">
+          <i class="bi bi-rss"></i> RSS
+        </a>
+      </form>
+    `;
+    mainEl.appendChild(subscribe);
+
+    // 2. Disfora comments (skip if post opts out via body-classes: no-comments)
+    if (document.body.classList.contains("no-comments")) {
+      return;
+    }
+
+    const section = document.createElement("section");
+    section.className = "blog-comments";
+    section.setAttribute("aria-label", "Comments");
+
+    const container = document.createElement("div");
+    container.setAttribute("data-disfora-comments", "");
+    section.appendChild(container);
+    mainEl.appendChild(section);
+
+    const script = document.createElement("script");
+    script.src = "https://disfora.com/public/disfora.js";
+    script.async = true;
+    document.body.appendChild(script);
+  })();
+</script>

@@ -1,0 +1,47 @@
+---
+pagetitle: "Daniel Kunk"
+page-layout: full
+toc: false
+listing:
+  - id: latest-posts
+    contents: "blog/*/index.qmd"
+    sort: "date desc"
+    type: grid
+    grid-columns: 3
+    max-items: 3
+    fields: [date, title, description, categories, reading-time]
+    categories: false
+---
+
+::::: {.hero-banner}
+:::: {.hero-grid}
+::: {.hero-copy}
+# Daniel Kunk {.hero-title}
+
+::: {.hero-lead}
+[Welcome to my personal website!]{.hero-lead-opening} I'll mainly use this space to tell stories wrapped into the occasional blog post. Some may be more technical than others, but I'll try to appeal to a mass audience. I'm hoping you can come away with some useful knowledge, interesting facts, or at least be entertained (while secretly learning!).
+:::
+
+::: {.hero-actions}
+[Blog](blog/index.qmd){.btn-hero-primary}
+[Gallery](gallery/index.qmd){.btn-hero-secondary}
+:::
+
+::: {.hero-socials}
+[<i class="bi bi-github"></i> GitHub](https://github.com/dankunk)
+[<i class="bi bi-linkedin"></i> LinkedIn](https://www.linkedin.com/in/danielkunk)
+:::
+:::
+
+::: {.gif-frame}
+![](images/rpadi_lateral_spin.gif){fig-alt="ASCII art animation of a spinning aphid (Rhopalosiphum padi)"}
+:::
+::::
+:::::
+
+::: {.section-heading}
+## Latest Posts
+:::
+
+::: {#latest-posts}
+:::

@@ -1,0 +1,6 @@
+author: "Daniel Kunk"
+freeze: auto
+title-block-banner: false
+format:
+  html:
+    include-after-body: _comments.html

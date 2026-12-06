@@ -1,0 +1,42 @@
+---
+title: "Blog"
+listing:
+  contents: "*/index.qmd"
+  sort: "date desc"
+  type: default
+  categories: true
+  feed: true
+  fields: [date, title, description, categories, reading-time]
+page-layout: full
+---
+
+```{=html}
+<div class="subscribe-bar">
+  <div class="subscribe-copy">
+    <strong>Email notifications</strong>
+    <span>Get an email when a new post goes up.</span>
+  </div>
+  <form
+    action="https://buttondown.com/api/emails/embed-subscribe/danielkunk"
+    method="post"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="subscribe-form"
+  >
+    <label for="bd-email-blog" class="visually-hidden">Email address</label>
+    <input
+      type="email"
+      name="email"
+      id="bd-email-blog"
+      placeholder="you@example.com"
+      required
+      autocomplete="email"
+    />
+    <input type="hidden" name="embed" value="1" />
+    <button type="submit" class="btn-subscribe">Subscribe</button>
+    <a href="index.xml" class="subscribe-rss" title="RSS feed" aria-label="RSS feed">
+      <i class="bi bi-rss"></i> RSS
+    </a>
+  </form>
+</div>
+```

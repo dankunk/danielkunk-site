@@ -1,0 +1,16 @@
+# Quarto build outputs and cache
+/_site/
+/.quarto/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.Rproj.user/
+.Rhistory
+.RData
+.vscode/
+
+# Note: Keep _freeze/ tracked in Git when using `freeze: auto`
+# so GitHub Actions can render pages without re-executing heavy R/Python chunks.
+
+**/*.quarto_ipynb

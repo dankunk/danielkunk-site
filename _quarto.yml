@@ -1,0 +1,39 @@
+project:
+  type: website
+  output-dir: _site
+
+execute:
+  freeze: auto
+
+website:
+  title: "Daniel Kunk"
+  site-url: https://danielkunk.com
+  search: true
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: blog/index.qmd
+        text: Blog
+      - href: gallery/index.qmd
+        text: Gallery
+    right:
+      - icon: github
+        href: https://github.com/dankunk
+        aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/danielkunk
+        aria-label: LinkedIn
+
+  page-footer:
+    left: "© 2026 Daniel Kunk"
+    right: "Built with Quarto"
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles.scss]
+      dark: [darkly, styles.scss]
+    toc: true
+    code-copy: true
+    smooth-scroll: true

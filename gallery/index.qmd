@@ -1,0 +1,10 @@
+---
+title: "Gallery"
+lightbox: true
+---
+
+Click any image to view full size.
+
+::: {layout-ncol=3}
+![Bald Eagle (Dec 5, 2026)](images/20261205_Eagle.jpg){group="main-gallery"}
+:::

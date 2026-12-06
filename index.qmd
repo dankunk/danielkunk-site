@@ -2,6 +2,9 @@
 pagetitle: "Daniel Kunk"
 page-layout: full
 toc: false
+include-in-header:
+  - text: |
+      <meta name="disfora-site-verification" content="a7e902cf0683412048f20eeea3a4e9e8">
 listing:
   - id: latest-posts
     contents: "blog/*/index.qmd"
